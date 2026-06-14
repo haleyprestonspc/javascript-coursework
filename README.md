@@ -1,2 +1,2 @@
 # javascript-coursework
-Coursework for COP2801 - JavaScript fundamentals and beyond
+Haley Preston - Coursework for COP2801 - JavaScript fundamentals and beyond
